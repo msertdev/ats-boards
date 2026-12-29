@@ -23,7 +23,7 @@ Most companies do not host their own job list. The career page embeds a board on
 | Oracle Recruiting | `{host}.fa.{region}.oraclecloud.com/…/sites/CX_…` | `recruitingCEJobRequisitions` | Sana Kliniken (1,117) |
 | softgarden | `{code}.softgarden.io` | JobPosting JSON-LD on posting pages | visiolife-group |
 
-Only Germany-located postings are returned; the location filter is intentionally conservative (see `germany.ts`).
+Only postings in Germany are returned. The text filter in [germany.ts](src/germany.ts) accepts `Remote - Germany`, `Deutschlandweit` and `Home Office (DE)`. A location of `Remote` alone does not establish the country.
 
 ## Install
 

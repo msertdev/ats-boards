@@ -22,7 +22,15 @@ function fixtureFetch(input: string | URL | Request): Promise<Response> {
     )
   }
   if (url.includes('boards-api.greenhouse.io')) {
-    return Promise.resolve(json({ jobs: [{ id: 42, title: 'Engineer', location: { name: 'Berlin, Germany' } }] }))
+    return Promise.resolve(
+      json({
+        jobs: [
+          { id: 42, title: 'Engineer', location: { name: 'Home Office (DE)' } },
+          { id: 43, title: 'Designer', location: { name: 'Remote' } },
+          { id: 44, title: 'Manager', location: { name: 'Home Office (AT)' } },
+        ],
+      }),
+    )
   }
   if (url.includes('api.lever.co')) {
     return Promise.resolve(

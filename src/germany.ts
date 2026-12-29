@@ -67,5 +67,6 @@ const ALMANYA_IZLERI = [
 export function almanyaMi(yer?: string | null): boolean {
   if (!yer) return false
   const s = sadelestir(yer)
+  if (/^(?:remote|home office)\s*\(\s*de\s*\)$/.test(s)) return true
   return ALMANYA_IZLERI.some((iz) => s.includes(iz))
 }
